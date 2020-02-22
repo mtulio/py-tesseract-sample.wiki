@@ -1,0 +1,3 @@
+# Sample images
+
+- Cupom Fiscal
